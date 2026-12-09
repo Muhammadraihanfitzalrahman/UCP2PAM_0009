@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DokumentasiPrompting_0009"
+rootProject.name = "UCP2PAM_0009"
 include(":app")
